@@ -11,4 +11,8 @@
     <string name="transactions_yesterday">ВЧЕРА</string>
     <string name="transactions_by_account">Операции по счёту</string>
     <string name="transactions_history">История операций</string>
+    <string name="transaction_detail_load_error">Не удалось загрузить операцию</string>
+    <string name="dispute_error_not_payment">Оспорить можно только платёж по карте</string>
+    <string name="dispute_error_too_old">Оспорить можно только операции не старше 30 дней</string>
+    <string name="dispute_error_network">Не удалось отправить заявку. Проверьте подключение и попробуйте снова</string>
 </resources>

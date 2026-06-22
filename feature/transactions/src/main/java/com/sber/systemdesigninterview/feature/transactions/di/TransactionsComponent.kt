@@ -5,9 +5,9 @@ import com.sber.systemdesigninterview.feature.transactions.presentation.Transact
 import dagger.Component
 
 /**
- * TODO: [Interview — Практика] TransactionDetailViewModel.Factory уже добавлена ниже.
- *  Убедитесь, что Dagger может предоставить все зависимости для GetTransactionByIdUseCase.
- *  Если чего-то не хватает в TransactionsDependencies — добавьте provision method.
+ * GetTransactionByIdUseCase и DisputeTransactionUseCase помечены @Inject; их зависимости
+ * (TransactionDao, TransactionApi) уже экспонированы в TransactionsDependencies, поэтому
+ * Dagger собирает граф без дополнительных provision-методов.
  */
 @Component(dependencies = [TransactionsDependencies::class])
 interface TransactionsComponent {

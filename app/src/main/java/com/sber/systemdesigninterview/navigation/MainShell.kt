@@ -111,8 +111,6 @@ fun MainShell() {
                 )
             }
 
-            // TODO: [Interview — Практика] Подключите экран деталей транзакции.
-            //  Навигация и маршрут TransactionDetailRoute уже готовы.
             composable<TransactionDetailRoute> {
                 val transactionsComponent = remember {
                     DaggerTransactionsComponent.factory().create(appComponent)
