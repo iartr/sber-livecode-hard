@@ -1,0 +1,14 @@
+*.iml
+.gradle
+/local.properties
+/.idea/
+.DS_Store
+**/build/
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+supabase.properties
+INTERVIEW_PLAN.md
+INTERVIEW_QUESTIONS.md
+INTERVIEW_QUESTIONS_SENIOR.md

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="transactions_search_placeholder">Поиск операций…</string>
+    <string name="transactions_filter_all">Все</string>
+    <string name="transactions_filter_transfers">Переводы</string>
+    <string name="transactions_filter_payments">Платежи</string>
+    <string name="transactions_filter_deposits">Пополнения</string>
+    <string name="transactions_filters">Фильтры</string>
+    <string name="transactions_empty">Ничего не найдено</string>
+    <string name="transactions_today">СЕГОДНЯ</string>
+    <string name="transactions_yesterday">ВЧЕРА</string>
+    <string name="transactions_by_account">Операции по счёту</string>
+    <string name="transactions_history">История операций</string>
+</resources>

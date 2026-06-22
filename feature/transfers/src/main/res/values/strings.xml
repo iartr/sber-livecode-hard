@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="transfer_title">Перевод средств</string>
+    <string name="transfer_subtitle">Безопасный перевод между счетами</string>
+    <string name="transfer_from_label">Со счёта</string>
+    <string name="transfer_to_label">На счёт</string>
+    <string name="transfer_amount_label">Сумма (₽)</string>
+    <string name="transfer_button">Перевести</string>
+    <string name="transfer_pending_message">Офлайн-режим • Перевод будет отправлен при подключении</string>
+    <string name="transfer_info">Переводы между счетами выполняются мгновенно. В офлайн-режиме перевод будет поставлен в очередь и выполнен при подключении к сети.</string>
+    <string name="transfer_amount_header">СУММА ПЕРЕВОДА</string>
+    <string name="transfer_swap">Поменять местами</string>
+    <string name="transfer_select_account">Выберите счёт</string>
+    <string name="transfer_confirm">Подтвердить перевод %s ₽</string>
+    <string name="transfer_error_generic">Ошибка перевода</string>
+</resources>

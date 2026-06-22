@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="biometric_prompt_title">Вход в приложение</string>
+    <string name="biometric_prompt_subtitle">Подтвердите биометрию</string>
+    <string name="biometric_prompt_negative_button">Использовать PIN</string>
+    <string name="biometric_key_invalidated">Биометрические данные изменены. Войдите с помощью PIN.</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dashboard_greeting">Добро пожаловать</string>
+    <string name="dashboard_overview">Обзор финансов</string>
+    <string name="dashboard_total_balance">ОБЩИЙ БАЛАНС</string>
+<string name="dashboard_active_accounts">Активные счета</string>
+    <string name="dashboard_spending_analytics">Аналитика расходов</string>
+    <string name="dashboard_recent_transactions">Последние операции</string>
+    <string name="dashboard_filter">Фильтр</string>
+    <string name="dashboard_account_checking">ТЕКУЩИЙ</string>
+    <string name="dashboard_account_savings">НАКОПИТЕЛЬНЫЙ</string>
+    <string name="dashboard_account_credit">КРЕДИТНЫЙ</string>
+</resources>
