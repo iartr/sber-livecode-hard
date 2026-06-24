@@ -1,6 +1,6 @@
-# Dark Vault — Banking App
+# sber-livecode-hard
 
-Референсное банковское приложение для подготовки к Android System Design Interview.
+Референсное банковское приложение.
 
 ## Скриншоты
 
